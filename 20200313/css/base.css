@@ -1,0 +1,51 @@
+* {
+  margin: 0;
+  padding: 0;
+  text-decoration: none;
+  list-style: none;
+  color: black;
+  font-family: "Source Han Sans CN","Microsoft YaHei","黑体","SimHei";
+  box-sizing: border-box;
+}
+
+body {
+  /* background-color: #f2f2f2; */
+  /* min-width: 1200px; */
+}
+
+.w {
+  width: 1000px;
+  margin: 0 auto;
+  /* margin-bottom: 10px; */
+}
+
+.right {
+  float: right;
+}
+
+.left {
+  float: left;
+}
+
+.clearfix::after {
+  content: '';
+  display: none;
+  visibility: hidden;
+  height: 0;
+  line-height: 0;
+  clear: both;
+}
+
+.clearfix {
+  zoom: 1;
+}
+
+.hidden {
+  display: none;
+  visibility: hidden;
+}
+
+button {
+  border: none;
+  outline: none;
+}

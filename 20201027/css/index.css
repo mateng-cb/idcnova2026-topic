@@ -1,0 +1,186 @@
+/* CSS Document */
+body,
+ul,
+ol,
+li,
+p,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+form,
+fieldset,
+table,
+td,
+img,
+div {
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+
+body {
+  background: #fff;
+  color: #333;
+  font-size: 18px;
+  font-family: "Arial Regular";
+}
+
+ul,
+ol {
+  list-style-type: none;
+}
+
+select,
+input,
+img,
+select {
+  vertical-align: middle;
+}
+
+input{  
+  background:none;  
+  outline:none;  
+  border:1px solid #ccc;
+}
+input:focus{   
+  border:none;
+}
+a {
+  text-decoration: none;
+}
+
+a:link {
+  color: #333;
+}
+
+a:visited {
+  color: #333;
+}
+
+a:hover,
+a:active,
+a:focus {
+  color: #4da9ff;
+}
+
+.clearfix::before,
+.clearfix::after {
+  content: "";
+  height: 0;
+  line-height: 0;
+  display: block;
+  visibility: hidden;
+  clear: both;
+}
+
+.clearfix:after {
+  clear: both;
+}
+
+.clearfix {
+  *zoom: 1;
+}
+
+.w {
+  width: 1000px;
+  margin: 0 auto;
+}
+
+.fl {
+  float: left;
+}
+
+.fr {
+  float: right;
+}
+.hidden{
+  display: none;
+}
+
+.header{
+  height: 80px;
+  line-height: 80px;
+}
+
+.banner{
+  height: 600px;
+  background: url(../image/aicdcBanner.png) no-repeat center;
+  width: 100%;
+}
+.article{
+  display: flex;
+  margin-top: 40px;
+}
+.article .artLeft{
+  width: 50%;
+  box-sizing: border-box;
+  padding-right: 20px;
+}
+.article .artRight{
+  width: 50%;
+  box-sizing: border-box;
+  padding-left: 20px;
+}
+.article .artLeft h2{
+  color: #0f9cdc;
+  font-size: 24px;
+  margin-bottom: 10px;
+}
+.article .artLeft h6{
+  color: #0f9cdc;
+  font-size: 15px;
+  margin-bottom: 10px;
+}
+.article .artLeft p,.article .artRight p{
+  color: #000;
+  font-size: 14px;
+  line-height: 24px;
+}
+.article .artRight h2{
+  color: #fff;
+  font-size: 24px;
+  margin-bottom: 30px;
+  background-color: #7e86f0;
+  display: inline-block;
+  padding: 2px 5px;
+}
+.article .artRight h6{
+  color: #7e86f0;
+  font-size: 20px;
+  margin-bottom: 10px;
+}
+.sendEmail{
+  line-height: 50px;
+  color: #000;
+  background-color: #e1f6ff;
+text-align: center;
+margin-top: 45px;
+}
+.sendEmail a{
+  color: #7e86f0;
+}
+.footer{
+    background-image: -moz-linear-gradient( 90deg, rgb(8,34,95) 0%, rgb(14,54,152) 100%);
+    background-image: -webkit-linear-gradient( 90deg, rgb(8,34,95) 0%, rgb(14,54,152) 100%);
+    background-image: -ms-linear-gradient( 90deg, rgb(8,34,95) 0%, rgb(14,54,152) 100%);
+    height: 212px;
+overflow: hidden;
+}
+.footer h2{
+  text-align: center;
+  color: #Fff;
+  font-size: 24px;
+  font-weight: bold;
+  margin: 45px 0;
+}
+.footer p {
+  padding: 0 108px;
+  box-sizing: border-box;
+}
+.footer p img{
+  /* height: 34px; */
+  /* padding-left: 0 108px; */
+}

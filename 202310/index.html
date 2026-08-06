@@ -1,0 +1,619 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=1100">
+    <title>DIFGC</title>
+    <link rel="stylesheet" href="./css/base.css">
+    <link rel="stylesheet" href="./css/style.css">
+    <link rel="stylesheet" href="./css/review.css">
+    <script src="./js/jquery.min-1.8.3.js"></script>
+    <meta name="description" content="数字基建全球采购者平台：行业数据库、公司数据库、数据中心数据库、线上会议活动、线下会议活动、国际合作、出海企业、国际企业">
+    <meta name="keywords" content=" 数据中心国际合作大会,中国IDC产业年度大典,数据中心,数据中心会议,数据中心行业,行业大会,国际会议,IDCC,企业出海,北京会议,行业报告">
+</head>
+
+<body class="review">
+    <!-- banner -->
+    <div class="banner">
+        <div class="w">
+
+            <a href="https://www.cloudpop.cn/topic/202310/index_en.html">
+                会议英文信息/ Conference Information in English
+            </a>
+        </div>
+    </div>
+    <!-- nav -->
+    <div class="nav w">
+        <a href="#bgInfo" rel="noopener noreferrer">大会背景</a>
+        <a href="#whyAttend" rel="noopener noreferrer">参会原因</a>
+        <a href="#forumAgenda" rel="noopener noreferrer">大会议程</a>
+        <a href="#previousSpeakers" rel="noopener noreferrer">往届嘉宾</a>
+
+        <a href="#participantList" rel="noopener noreferrer">参会人员</a>
+        <a href="#meetingSite" rel="noopener noreferrer">现场回顾</a>
+        <a href="#ExhibitorList" rel="noopener noreferrer">展商名单</a>
+        <a href="#bookingAVisit" rel="noopener noreferrer">报名参会</a>
+        <a href="#joinUs" rel="noopener noreferrer">赞助商机会</a>
+        <!-- <a href="./【会议总结】IDCC2022数据中心国际合作大会.pdf" rel="noopener noreferrer">回顾下载</a> -->
+    </div>
+    <!-- 大会背景 -->
+    <div class="bg-info" id="bgInfo">
+        <div class="w">
+            <div class="bg-info-content">
+
+                <div class="channel-title">
+                    大会背景
+                </div>
+                <div class="bg-info-text" style="margin-bottom: 54px;">
+                    <p>
+                        “数据中心国际合作大会”，作为一年一度的数据中心行业盛会，旨在促进数据中心行业的国际合作与交流，为业界专家、企业代表和学术界人士提供一个深入研讨、分享创新理念的平台。
+                    </p>
+                    <p id="whyAttend">
+                        数据中心作为当今数字时代的核心基础设施，在全球范围内扮演着关键角色。数据中心国际合作大会旨在提高数据中心行业的全球化水平，推动区域间的合作与发展。大会将聚集来自世界各地的行业领袖、专家学者和企业代表，共同探讨数据中心领域的最新趋势、创新技术和最佳实践。
+                    </p>
+                </div>
+            </div>
+            <div class="bg-info-content">
+
+                <div class="channel-title" style="background-image: url(./image/whyJoinBg.png);">
+                    参会原因
+                </div>
+                <div class="bg-info-text">
+                    <p>
+                        数据中心国际合作大会，是中国IDC产业年度大典IDCC2023的组成部分，IDCC大会将聚集近20000行业内人士，包括行业领导者、企业代表、学术界代表、技术专家、媒体代表等。中国IDC行业年度大典是一个开放的平台，不仅限于上述人员类型的参与。其他相关行业的代表、投资者、政府部门等也参与其中，以了解行业动态、拓展人脉和寻求合作机会。这些人员的参与将为大会带来更多的交流和合作机会，推动整个行业的发展和创新。而同期同地举办的数据中心国际合作大会致力于邀请国际行业相关者，拓展国际合作网络，提供与全球范围内的潜在合作伙伴建立联系和拓展合作机会的平台。通过与其他参会者的互动和交流，您可以建立有益的国际合作网络，寻找新的商业机会和合作伙伴。而对于海外参会者，将通过该平台了解中国数据中心行业的最新动态，共拓合作商机。
+                    </p>
+                </div>
+            </div>
+            <div class="bg-info-title flex-center">
+                <div class="bg-info-flex-item">
+                    <p>
+                        第一篇章
+                    </p>
+                    <p>数据中心热点区域市场洞察</p>
+                </div>
+                <div class="bg-info-flex-item">
+                    <p>
+                        第二篇章
+                    </p>
+                    <p>数据中心服务商全球化战略</p>
+                </div>
+                <div class="bg-info-flex-item">
+                    <p>
+                        第三篇章
+                    </p>
+                    <p>中国出海企业数字化进程</p>
+                </div>
+            </div>
+            <!-- <div class="bg-info-data flex-center">
+        <div class="bg-info-data-item">
+          <h3>
+            16 YEARS
+          </h3>
+          <h6>连续举办十六年</h6>
+        </div>
+        <div class="bg-info-data-item">
+          <h3>
+            10万+
+          </h3>
+          <h6>参会人数</h6>
+        </div>
+        <div class="bg-info-data-item">
+          <h3>
+            热点话题
+          </h3>
+          <h6>节能·低碳· ESG</h6>
+        </div>
+        <div class="bg-info-data-item">
+          <h3>
+            行业报告
+          </h3>
+          <h6>解读 & 洞察</h6>
+        </div>
+      </div> -->
+        </div>
+    </div>
+    <!-- 大会议程 -->
+    <div class="forum-agenda">
+        <div class="w">
+
+            <div class="channel-title" id="forumAgenda">
+                大会议程
+            </div>
+            <div class="forum-agenda-content">
+                <div class="forum-agenda-title">
+                    <h4 style="margin-bottom: 5px;">数据中心国际合作大会</h4>
+                    <p>主办单位：数据中心国际合作促进会</p>
+                    <p>协办单位：IDCNova 数字基建全球采购者平台</p>
+                </div>
+                <div class="forum-agenda-secend-title">
+                    <h5>演讲主题</h5>
+                </div>
+                <div class="forum-agenda-secend-title">
+                    <h5>第一篇章：全球热点区域市场洞察</h5>
+                </div>
+                <div class="forum-agenda-item">
+                    <p>全球数据中心市场观察</p>
+                </div>
+                <div class="forum-agenda-item">
+                    <p>助力中国出海企业的相关政策解读</p>
+                </div>
+                <div class="forum-agenda-item">
+                    <p>数据中心的热点区域</p>
+                </div>
+
+                <div class="forum-agenda-secend-title">
+                    <h5>第二篇章：数据中心服务商全球化战略</h5>
+                </div>
+                <div class="forum-agenda-item">
+                    <p>弹性部署，智能运营高质量数据中心</p>
+                </div>
+                <div class="forum-agenda-item">
+                    <p>助力全球数字基建行业发展</p>
+                </div>
+                <div class="forum-agenda-item">
+                    <p>数据中心布局服务趋势</p>
+                </div>
+                <div class="forum-agenda-secend-title">
+                    <h5>第三篇章：中国出海企业数字化进程</h5>
+                </div>
+                <div class="forum-agenda-item">
+                    <p>出海业务超低延时痛点与本地覆盖实践</p>
+                </div>
+                <div class="forum-agenda-item">
+                    <p>布局基础能力，加速全球网络节点架构</p>
+                </div>
+                <div class="forum-agenda-item">
+                    <p>本地化的数字产品服务</p>
+                </div>
+
+            </div>
+        </div>
+        <div class="topic">
+
+        </div>
+    </div>
+
+    <!-- 演讲嘉宾 -->
+    <div class="previous-speakers" id="previousSpeakers">
+        <div class="w">
+            <div class="channel-title" style="background-image: url(./image/PreviousSpeakersBg.png);">
+                往届嘉宾
+            </div>
+            <div class="flex-start">
+                <div class="flex-item">
+                    <div class="GOH">
+                        <div>GOH</div>
+                        <div></div>
+                    </div>
+                    <img src="./image/review-speakers/01.png" alt="">
+                    <h3>秦兰</h3>
+                    <p>瑞士联邦大苏黎世区 </p>
+                    <p>经济促进署（GZA）</p>
+                    <a href="https://www.cloudpop.cn/iin/detail?contentId=822793061883969536" target="_blank"
+                        rel="noopener noreferrer" class="speaker-review"></a>
+                </div>
+                <div class="flex-item">
+                    <div class="GOH">
+                        <div>GOH</div>
+                        <div></div>
+                    </div>
+                    <img src="./image/review-speakers/02.png" alt="">
+                    <h3>Damon Reid</h3>
+                    <p>Global Switch 集团亚太区</p>
+                    <p>执行总经理</p>
+                    <a href="https://www.cloudpop.cn/iin/detail?contentId=822794321840308224" target="_blank"
+                        rel="noopener noreferrer" class="speaker-review"></a>
+                </div>
+                <div class="flex-item">
+                    <div class="GOH">
+                        <div>GOH</div>
+                        <div></div>
+                    </div>
+                    <img src="./image/review-speakers/03.png" alt="">
+                    <h3>刘洋</h3>
+                    <p>Global Switch 香港 </p>
+                    <p>董事总经理</p>
+                    <a href="https://www.cloudpop.cn/iin/detail?contentId=825687197423239168" target="_blank"
+                        rel="noopener noreferrer" class="speaker-review"></a>
+                </div>
+                <div class="flex-item">
+                    <div class="GOH">
+                        <div>GOH</div>
+                        <div></div>
+                    </div>
+                    <img src="./image/review-speakers/04.png" alt="">
+                    <h3>张质弙</h3>
+                    <p>里瑞通 (Digital Realty) </p>
+                    <p>大中华区销售总监</p>
+                    <a href="https://www.cloudpop.cn/iin/detail?contentId=822794899110756352" target="_blank"
+                        rel="noopener noreferrer" class="speaker-review"></a>
+                </div>
+                <div class="flex-item">
+                    <div class="GOH">
+                        <div>GOH</div>
+                        <div></div>
+                    </div>
+                    <img src="./image/review-speakers/05.png" alt="">
+                    <h3>Coco Cheng</h3>
+                    <p>新意网集团有限公司 </p>
+                    <p>业务拓展部助力副总裁</p>
+                    <a href=" https://www.cloudpop.cn/iin/detail?contentId=822795304347631616" target="_blank"
+                        rel="noopener noreferrer" class="speaker-review"></a>
+                </div>
+                <div class="flex-item">
+                    <div class="GOH">
+                        <div>GOH</div>
+                        <div></div>
+                    </div>
+                    <img src="./image/review-speakers/06.png" alt="">
+                    <h3>张星</h3>
+                    <p>Digital Edge</p>
+                    <p>中国区总经理</p>
+                    <a href="https://www.cloudpop.cn/iin/detail?contentId=822795697106452480" target="_blank"
+                        rel="noopener noreferrer" class="speaker-review"></a>
+                </div>
+                <div class="flex-item">
+                    <div class="GOH">
+                        <div>GOH</div>
+                        <div></div>
+                    </div>
+                    <img src="./image/review-speakers/07.png" alt="">
+                    <h3>傅伟峰</h3>
+                    <p>Octopus Web Solution Inc. </p>
+                    <p>(OWS) CEO</p>
+                    <a href="https://www.cloudpop.cn/iin/detail?contentId=822796263584956416" target="_blank"
+                        rel="noopener noreferrer" class="speaker-review"></a>
+                </div>
+                <div class="flex-item">
+                    <div class="GOH">
+                        <div>GOH</div>
+                        <div></div>
+                    </div>
+                    <img src="./image/review-speakers/08.png" alt="">
+                    <h3>邱杨</h3>
+                    <p>阿里云</p>
+                    <p>边缘网络总监</p>
+                    <a href="https://www.cloudpop.cn/iin/detail?contentId=822796450919350272" target="_blank"
+                        rel="noopener noreferrer" class="speaker-review"></a>
+                </div>
+                <div class="flex-item">
+                    <div class="GOH">
+                        <div>GOH</div>
+                        <div></div>
+                    </div>
+                    <img src="./image/speaker/01.png" alt="">
+                    <h3>周鹏</h3>
+                    <p>Chayora 朝亚</p>
+                    <p>中国区销售副总裁</p>
+                    <a href="" target="_blank" rel="noopener noreferrer" class="speaker-review"
+                        style="background-image: url(./image/speakerNone.png);"></a>
+                </div>
+                <div class="flex-item">
+                    <div class="GOH">
+                        <div>GOH</div>
+                        <div></div>
+                    </div>
+                    <img src="./image/speaker/02.png" alt="">
+                    <h3>唐虎</h3>
+                    <p>OPPO</p>
+                    <p>基础设施总监</p>
+                    <a href="" target="_blank" rel="noopener noreferrer" class="speaker-review"
+                        style="background-image: url(./image/speakerNone.png);"></a>
+                </div>
+                <div class="flex-item">
+                    <div class="GOH">
+                        <div>GOH</div>
+                        <div></div>
+                    </div>
+                    <img src="./image/speaker/03.png" alt="">
+                    <h3>吴昊 (Darren)</h3>
+                    <p>菲律宾长途电话公司（PLDT）</p>
+                    <p>中国区负责人</p>
+                    <a href="" target="_blank" rel="noopener noreferrer" class="speaker-review"
+                        style="background-image: url(./image/speakerNone.png);"></a>
+                </div>
+                <div class="flex-item">
+                    <div class="GOH">
+                        <div>GOH</div>
+                        <div></div>
+                    </div>
+                    <img src="./image/speaker/07.png" alt="">
+                    <h3>Jeffrey Tay（郑新华）</h3>
+                    <p>SpaceDC</p>
+                    <p>全球战略销售和业务发展副总裁</p>
+                    <a href="" target="_blank" rel="noopener noreferrer" class="speaker-review"
+                        style="background-image: url(./image/speakerNone.png);"></a>
+                </div>
+                <div class="flex-item">
+                    <div class="GOH">
+                        <div>GOH</div>
+                        <div></div>
+                    </div>
+                    <img src="./image/speaker/08.png" alt="">
+                    <h3>Jessie Yan Yang</h3>
+                    <p>Indosat Singapore Pte Ltd VP</p>
+                    <a href="" target="_blank" rel="noopener noreferrer" class="speaker-review"
+                        style="background-image: url(./image/speakerNone.png);"></a>
+                </div>
+                <div class="flex-item">
+                    <div class="GOH">
+                        <div>GOH</div>
+                        <div></div>
+                    </div>
+                    <img src="./image/speaker/09.png" alt="">
+                    <h3>赖竞芳</h3>
+                    <p>Colt Data Center Service</p>
+                    <p>大中华区和国际大客户副总经理</p>
+                    <a href="" target="_blank" rel="noopener noreferrer" class="speaker-review"
+                        style="background-image: url(./image/speakerNone.png);"></a>
+                </div>
+                <div class="flex-item">
+                    <div class="GOH">
+                        <div>GOH</div>
+                        <div></div>
+                    </div>
+                    <img src="./image/speaker/12.png" alt="">
+                    <h3>Philip Lee</h3>
+                    <p>Equinix</p>
+                    <p>亚太地区物联网生态业务客户总监</p>
+                    <a href="" target="_blank" rel="noopener noreferrer" class="speaker-review"
+                        style="background-image: url(./image/speakerNone.png);"></a>
+                </div>
+                <div class="flex-item">
+                    <div class="GOH">
+                        <div>GOH</div>
+                        <div></div>
+                    </div>
+                    <img src="./image/speaker/14.png" alt="">
+                    <h3>Ole Baranowski</h3>
+                    <p>西门子智能基础设施集团</p>
+                    <p>行业销售总监</p>
+                    <a href="" target="_blank" rel="noopener noreferrer" class="speaker-review"
+                        style="background-image: url(./image/speakerNone.png);"></a>
+                </div>
+            </div>
+            <div class="flex support">
+                技术支持：<img src="./image/buyer-logo.png" alt="">
+            </div>
+        </div>
+    </div>
+    <!-- 参会人员） -->
+    <div class="participant-list" id="participantList">
+        <div class="w">
+            <div class="channel-title">
+                参会人员
+            </div>
+            <div class="flex-start">
+                <div class="flex">
+                    <div class="type">
+                        公司类型
+                    </div>
+                    <ul>
+                        <li>数据中心运营商</li>
+                        <li>数据中心设备厂商</li>
+                        <li>金融/投资</li>
+                        <li> 科技/互联网公司</li>
+                        <li>咨询研究机构</li>
+                        <li>政府/央国企/事业单位</li>
+                        <li>媒体</li>
+
+                    </ul>
+                </div>
+                <div class="flex">
+                    <div class="type">
+                        职业类型
+                    </div>
+                    <ul>
+                        <li>政府领导</li>
+                        <li>董事长/高级管理人员</li>
+                        <li>销售/商务</li>
+                        <li>运维/技术</li>
+                        <li>采购</li>
+                        <li>顾问/专家</li>
+                        <li>媒体/记者/编辑</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!--会议现场  -->
+    <div class="meeting-site" id="meetingSite">
+        <div class="w">
+            <div class="channel-title">
+                现场回顾
+            </div>
+        </div>
+        <div class="meeting-site-content">
+
+        </div>
+    </div>
+    <!--展商名单  -->
+    <div class="meeting-site" id="ExhibitorList">
+        <div class="w">
+            <div class="channel-title" style="background-image: url(./image/ExhibitorList.png);">
+                展商名单
+            </div>
+        </div>
+        <div class="meeting-site-content" style="background-image: url(./image/exhibitorListLogo.png);height: 225px;">
+
+        </div>
+    </div>
+    <!--报名参会  -->
+    <div class="meeting-site" id="bookingAVisit">
+        <div class="w">
+            <div class="channel-title" style="background-image: url(./image/Booking-a-Visit-Ticket-—.png);">
+                报名参会
+            </div>
+        </div>
+
+        <div class="w bookingAVisitForm">
+            <form action="#">
+                <div><label for="name">名<span>*</span></label><input type="input" name="name" id="name" placeholder=""
+                        value="" required="required"></div>
+                <div><label for="lastName">姓<span>*</span></label><input type="input" name="lastName" id="lastName"
+                        placeholder="" value="" required="required"></div>
+                <div><label for="job">职位<span>*</span></label><input type="input" name="job" id="job" placeholder=""
+                        value="" required="required"></div>
+                <div><label for="company">公司名称<span>*</span></label><input type="input" name="company" id="company"
+                        placeholder="" value="" required="required"></div>
+                <div><label for="email">邮箱<span>*</span></label><input type="input" name="email" id="email"
+                        placeholder="" value="" required="required"></div>
+                <div><label for="phone">电话<span>*</span></label><input type="input" name="phone" id="phone"
+                        placeholder="" value="" required="required"></div>
+                <div><button id="submitBtn" class="submit-btn" type="button" onclick="validForm()">提交</button></div>
+                <div class="tips error">
+                    <p>
+
+                        信息不全，请补充信息后重新提交 
+                    </p>
+                </div>
+                <div class="tips success">
+                    <p>
+
+                        提交成功
+                    </p>
+                </div>
+            </form>
+            <script>
+                function validForm() {
+                    $('.tips').hide();
+                    var val = "", required = false;
+                    required = $("#name").attr("required");
+                    if (required) {
+                        val = $("#name").val();
+                        if (!val) {
+                            $('.tips.error').show();
+                            return false
+                        }
+                    };
+                    required = $("#lastName").attr("required");
+                    if (required) {
+                        val = $("#lastName").val();
+                        if (!val) { $('.tips.error').show(); return false }
+                    }; required = $("#job").attr("required");
+                    if (required) {
+                        val = $("#job").val();
+                        if (!val) { $('.tips.error').show(); return false }
+                    }; required = $("#company").attr("required");
+                    if (required) {
+                        val = $("#company").val();
+                        if (!val) { $('.tips.error').show(); return false }
+                    };
+                    required = $("#email").attr("required");
+                    if (required) {
+                        val = $("#email").val();
+                        if (!val) { $('.tips.error').show(); return false }
+                    }; required = $("#phone").attr("required");
+                    if (required) {
+                        val = $("#phone").val();
+                        if (!val) { $('.tips.error').show(); return false }
+                    }; submit();
+                }
+                function submit() {
+                    var formData = handleFormData();
+                    $.ajax({
+                        type: "post",
+                        url: "https://top.cloudpop.cn/prod-api/api/smartform/submit/ffeadd9099b042caa605dbe454de0f7e",
+                        data: { data: JSON.stringify(formData) }, dataType: "json",
+                        success: function(data) {
+                            console.log(data)
+                            if (data.code == 200) {
+                            $('.tips.success').show()
+                                $("#name").val('')
+                                $("#lastName").val('')
+                                $("#job").val('')
+                                $("#company").val('')
+                                $("#email").val('')
+                                $("#phone").val('')
+ 
+                            } else {
+                            $('.tips.error').show()
+
+                            }
+                        },
+                        error: function(data) {
+                            alert("提交失败，请稍后重试")
+                        }
+                    });
+                }
+                function handleFormData() {
+                    var formData = {
+                        name: $("#name").val(), lastName: $("#lastName").val(), job: $("#job").val(), company: $("#company").val(), email: $("#email").val(), phone: $("#phone").val(),
+                    };
+                    return formData;
+                };
+            </script>
+        </div>
+
+    </div>
+    </div>
+    <!--赞助商机会  -->
+    <div class="join-us" id="joinUs">
+        <div class="w">
+            <div class="channel-title"
+                style="background-image: url(./image/Enquire-about-our-sponsorship-opportunities-—.png);">
+                赞助商机会
+            </div>
+        </div>
+        <div class="join-us-content w">
+            <p class="join-us-intr">数据中心国际合作大会将于每年和中国IDC产业年度大典(IDCC)同期同地举办，联系我们了解赞助商合作机会。</p>
+            <div class="joinUsBox">
+                <div class="leftText">
+                    <!-- <div>填写表格，我们的活动经理将很快与您联系。</div> -->
+                    <p>赞助商机会包括如下几类：</p>
+                    <p><span></span> 不同类别的赞助套餐(包括展位和营销) </p>
+                    <p><span></span> 演讲机会(主题演讲、圆桌论坛) </p>
+                    <p><span></span> 广告位 (墙体外立面大广告、垂幅广告、手提袋广告等) </p>
+                    <p><span></span> 更多 ！ </p>
+                </div>
+                <div class="rightImg"><img src="./image/zzsjh.png" alt=""></div>
+            </div>
+
+            <div class="flex">
+                <div class="contact">
+                    <h5>联系方式</h5>
+                    <div class="line"></div>
+
+                    <p class="contact-people">刘先生</p>
+                    <p class="contact-email">邮箱: <a href="mailto:ajeen@idcquan.com">ajeen@idcquan.com</a></p>
+                    <div class="line"></div>
+                    <p class="contact-people">李女士</p>
+                    <p class="contact-email">邮箱: <a href="mailto:pm.s@idcnova.com">pm.s@idcnova.com</a></p>
+                    <div class="line"></div>
+
+                </div>
+                <div class="ewm-box">
+                    <img src="./image/joinus-ewm.png" alt="">
+                    <p>微信扫码加入</p>
+                    <p>“数字基建全球采购者平台”微信群组</p>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- footer -->
+
+    <footer>
+        <div class="flex-space-between link w852 ">
+            <a href="#bgInfo" rel="noopener noreferrer">大会背景</a>
+            <a href="#whyAttend" rel="noopener noreferrer">参会原因</a>
+            <a href="#forumAgenda" rel="noopener noreferrer">大会议程</a>
+            <a href="#previousSpeakers" rel="noopener noreferrer">往届嘉宾</a>
+
+            <a href="#participantList" rel="noopener noreferrer">参会人员</a>
+            <a href="#meetingSite" rel="noopener noreferrer">现场回顾</a>
+            <a href="#ExhibitorList" rel="noopener noreferrer">展商名单</a>
+            <a href="#bookingAVisit" rel="noopener noreferrer">报名参会</a>
+            <a href="#joinUs" rel="noopener noreferrer">赞助商机会</a>
+
+        </div>
+        <div class="w flex-center">
+            <div><img src="./image/footlogo1.png" alt=""></div>
+            <div><img src="./image/footlogo2.png" alt=""></div>
+            <div><img src="./image/footlogo3.png" alt=""></div>
+        </div>
+    </footer>
+</body>
+
+</html>
